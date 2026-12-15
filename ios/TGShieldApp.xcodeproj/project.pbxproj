@@ -1,0 +1,285 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		82BDE45F12D64E99A677596E /* TGShieldApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01F653762D8247D9A0F5E6DF /* TGShieldApp.swift */; };
+		065471088D15485097374C4A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0FFE9CA7599E44688B2ED866 /* Assets.xcassets */; };
+		A3DADB36724545A3AD48750E /* TGModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F16D64ED8344E5A8F0797AD /* TGModels.swift */; };
+		8B3E45E253114BD7BE0C2D46 /* TGService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B4B7957AE864178ADD593B6 /* TGService.swift */; };
+		3EF14706C8924BB98A5C02A2 /* VaultLockView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1C82F5D10644F08BFD96413 /* VaultLockView.swift */; };
+		A4F1DCBC37C0493491404725 /* AuthViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9D8F6F4092C481886FF99EE /* AuthViews.swift */; };
+		1F340589FFD4459FAFA192A4 /* ChatViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = A68725D54F914DAAABFAA980 /* ChatViews.swift */; };
+		4B04CBE84D3142A9BF61239E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2437292AC569414483B1F25E /* ContentView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		01F653762D8247D9A0F5E6DF /* TGShieldApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TGShieldApp.swift"; sourceTree = "<group>"; };
+		3B3F81D217BF4284B8FB2D46 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+		0FFE9CA7599E44688B2ED866 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
+		7F16D64ED8344E5A8F0797AD /* TGModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/TGModels.swift"; sourceTree = "<group>"; };
+		3B4B7957AE864178ADD593B6 /* TGService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/TGService.swift"; sourceTree = "<group>"; };
+		A1C82F5D10644F08BFD96413 /* VaultLockView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/VaultLockView.swift"; sourceTree = "<group>"; };
+		A9D8F6F4092C481886FF99EE /* AuthViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/AuthViews.swift"; sourceTree = "<group>"; };
+		A68725D54F914DAAABFAA980 /* ChatViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/ChatViews.swift"; sourceTree = "<group>"; };
+		2437292AC569414483B1F25E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/ContentView.swift"; sourceTree = "<group>"; };
+		951DD9D14B4A40DDB46BA29E /* TGShieldApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TGShieldApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		33632D450C1244E289978487 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3A03C72D44C743F084D56CB2 = {
+			isa = PBXGroup;
+			children = (
+				706336DBF8D5440796982C45 /* TGShieldApp */,
+				2FD0DCCE0CDE45899CD35815 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2FD0DCCE0CDE45899CD35815 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				951DD9D14B4A40DDB46BA29E /* TGShieldApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		706336DBF8D5440796982C45 /* TGShieldApp */ = {
+			isa = PBXGroup;
+			children = (
+				01F653762D8247D9A0F5E6DF /* TGShieldApp.swift */,
+				3B3F81D217BF4284B8FB2D46 /* Info.plist */,
+				0FFE9CA7599E44688B2ED866 /* Assets.xcassets */,
+				7F16D64ED8344E5A8F0797AD /* TGModels.swift */,
+				3B4B7957AE864178ADD593B6 /* TGService.swift */,
+				A1C82F5D10644F08BFD96413 /* VaultLockView.swift */,
+				A9D8F6F4092C481886FF99EE /* AuthViews.swift */,
+				A68725D54F914DAAABFAA980 /* ChatViews.swift */,
+				2437292AC569414483B1F25E /* ContentView.swift */,
+			);
+			path = TGShieldApp;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8960FF9C0C4441FE97B55899 /* TGShieldApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 74BABC6FFF014C9CBF982F95 /* Build configuration list for PBXNativeTarget "TGShieldApp" */;
+			buildPhases = (
+				A0C860F889914E24918AA001 /* Sources */,
+				33632D450C1244E289978487 /* Frameworks */,
+				EB7E0B6D3E404A3D8FB2C9B5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TGShieldApp;
+			productName = TGShieldApp;
+			productReference = 951DD9D14B4A40DDB46BA29E /* TGShieldApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6DDEF128E05B488D8071240C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					8960FF9C0C4441FE97B55899 = {
+						CreatedOnToolsVersion = 15.0;
+						DevelopmentTeam = NVNR4HSB3A;
+					};
+				};
+			};
+			buildConfigurationList = 8325ECD420A5489D8243C93E /* Build configuration list for PBXProject "TGShieldApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 3A03C72D44C743F084D56CB2;
+			productRefGroup = 2FD0DCCE0CDE45899CD35815 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8960FF9C0C4441FE97B55899 /* TGShieldApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		EB7E0B6D3E404A3D8FB2C9B5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				065471088D15485097374C4A /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A0C860F889914E24918AA001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				82BDE45F12D64E99A677596E /* TGShieldApp.swift in Sources */,
+				A3DADB36724545A3AD48750E /* TGModels.swift in Sources */,
+				8B3E45E253114BD7BE0C2D46 /* TGService.swift in Sources */,
+				3EF14706C8924BB98A5C02A2 /* VaultLockView.swift in Sources */,
+				A4F1DCBC37C0493491404725 /* AuthViews.swift in Sources */,
+				1F340589FFD4459FAFA192A4 /* ChatViews.swift in Sources */,
+				4B04CBE84D3142A9BF61239E /* ContentView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		22DA41E1D8334044AA345B5D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BC8406B70B2B4D5D848789A7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		EFAA15F3416B46CC9D7F74BB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = NVNR4HSB3A;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TGShieldApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ilnaz.tgshield;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4918E9C3E79D40FB9BF6A86D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = NVNR4HSB3A;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TGShieldApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ilnaz.tgshield;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8325ECD420A5489D8243C93E /* Build configuration list for PBXProject "TGShieldApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				22DA41E1D8334044AA345B5D /* Debug */,
+				BC8406B70B2B4D5D848789A7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		74BABC6FFF014C9CBF982F95 /* Build configuration list for PBXNativeTarget "TGShieldApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EFAA15F3416B46CC9D7F74BB /* Debug */,
+				4918E9C3E79D40FB9BF6A86D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = 6DDEF128E05B488D8071240C /* Project object */;
+}
